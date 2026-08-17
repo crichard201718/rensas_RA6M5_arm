@@ -1,0 +1,409 @@
+<html>
+<body>
+<pre>
+<h1>µVision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: ¦ÌVision V5.29.0.0
+Copyright (C) 2019 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: 123 123, 123, LIC=RC93N-YTK6E-SB3EJ-U1P6N-Z1PVJ-QMP6U
+ 
+Tool Versions:
+Toolchain:       MDK-ARM Plus  Version: 5.29.0.0
+Toolchain Path:  D:\keil\mdk\ARM\ARMCLANG\Bin
+C Compiler:      ArmClang.exe V6.13.1
+Assembler:       Armasm.exe V6.13.1
+Linker/Locator:  ArmLink.exe V6.13.1
+Library Manager: ArmAr.exe V6.13.1
+Hex Converter:   FromElf.exe V6.13.1
+CPU DLL:         SARMV8M.DLL V5.29.0.0
+Dialog DLL:      DCM.DLL V1.17.3.0
+Target DLL:      Segger\JL2CM3.dll V2.99.36.0
+Dialog DLL:      TCM.DLL V1.36.5.0
+ 
+<h2>Project:</h2>
+F:\MYWORK\program\RS\project\RS_TEST0\RS_TEST0.uvprojx
+Project File Date:  02/04/2026
+
+<h2>Output:</h2>
+*** Using Compiler 'V6.13.1', folder: 'D:\keil\mdk\ARM\ARMCLANG\Bin'
+Build target 'Target_1'
+Before Build - User command #1: cmd /c ""F:\MYWORK\program\RS\project\RS_TEST0\rasc_launcher.bat" "F:\MYWORK\program\RS\project\RS_TEST0\rasc_version.txt" -nosplash --launcher.suppressErrors --generate --compiler ARMv6 --devicefamily ra "F:\MYWORK\program\RS\project\RS_TEST0\configuration.xml" 2> "%TEMP%\rasc_stderr.out" && echo. > "F:\MYWORK\program\RS\project\RS_TEST0\output.rasc""
+[INFO] Input file "F:\MYWORK\program\RS\project\RS_TEST0\configuration.xml" is older than output file "F:\MYWORK\program\RS\project\RS_TEST0\output.rasc". Skipping RASC invocation.
+warning: unknown warning option '-Wno-unused-but-set-variable'; did you mean '-Wno-unused-const-variable'? [-Wunknown-warning-option]
+warning: unknown warning option '-Wno-deprecated-non-prototype' [-Wunknown-warning-option]
+src/hal_entry.c(1): warning: In file included from...
+./ra_gen\hal_data.h(5): warning: In file included from...
+./ra/fsp/inc/api\bsp_api.h(50): warning: In file included from...
+./ra/fsp/inc/api/../../src/bsp/mcu/all/bsp_common.h(32): error: 'bsp_linker_info.h' file not found
+#include "bsp_linker_info.h"
+         ^~~~~~~~~~~~~~~~~~~
+2 warnings and 1 error generated.
+compiling hal_entry.c...
+warning: unknown warning option '-Wno-unused-but-set-variable'; did you mean '-Wno-unused-const-variable'? [-Wunknown-warning-option]
+warning: unknown warning option '-Wno-deprecated-non-prototype' [-Wunknown-warning-option]
+F:/MYWORK/program/RS/project/RS_TEST0/ra/fsp/src/bsp/mcu/all/bsp_macl.c(10): warning: In file included from...
+F:/MYWORK/program/RS/project/RS_TEST0/ra/fsp/src/bsp/mcu/all/bsp_macl.h(15): warning: In file included from...
+./ra/fsp/inc/api\bsp_api.h(50): warning: In file included from...
+./ra/fsp/inc/api/../../src/bsp/mcu/all/bsp_common.h(32): error: 'bsp_linker_info.h' file not found
+#include "bsp_linker_info.h"
+         ^~~~~~~~~~~~~~~~~~~
+2 warnings and 1 error generated.
+compiling bsp_macl.c...
+warning: unknown warning option '-Wno-unused-but-set-variable'; did you mean '-Wno-unused-const-variable'? [-Wunknown-warning-option]
+warning: unknown warning option '-Wno-deprecated-non-prototype' [-Wunknown-warning-option]
+F:/MYWORK/program/RS/project/RS_TEST0/ra/fsp/src/bsp/mcu/all/bsp_group_irq.c(10): warning: In file included from...
+./ra/fsp/inc/api\bsp_api.h(50): warning: In file included from...
+./ra/fsp/inc/api/../../src/bsp/mcu/all/bsp_common.h(32): error: 'bsp_linker_info.h' file not found
+#include "bsp_linker_info.h"
+         ^~~~~~~~~~~~~~~~~~~
+2 warnings and 1 error generated.
+compiling bsp_group_irq.c...
+warning: unknown warning option '-Wno-unused-but-set-variable'; did you mean '-Wno-unused-const-variable'? [-Wunknown-warning-option]
+warning: unknown warning option '-Wno-deprecated-non-prototype' [-Wunknown-warning-option]
+F:/MYWORK/program/RS/project/RS_TEST0/ra/fsp/src/bsp/mcu/all/bsp_guard.c(7): warning: In file included from...
+F:/MYWORK/program/RS/project/RS_TEST0/ra/fsp/src/bsp/mcu/all/bsp_guard.h(10): warning: In file included from...
+./ra/fsp/inc/api\bsp_api.h(50): warning: In file included from...
+./ra/fsp/inc/api/../../src/bsp/mcu/all/bsp_common.h(32): error: 'bsp_linker_info.h' file not found
+#include "bsp_linker_info.h"
+         ^~~~~~~~~~~~~~~~~~~
+2 warnings and 1 error generated.
+compiling bsp_guard.c...
+warning: unknown warning option '-Wno-unused-but-set-variable'; did you mean '-Wno-unused-const-variable'? [-Wunknown-warning-option]
+warning: unknown warning option '-Wno-deprecated-non-prototype' [-Wunknown-warning-option]
+F:/MYWORK/program/RS/project/RS_TEST0/ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/system.c(24): warning: In file included from...
+./ra/fsp/inc/api\bsp_api.h(50): warning: In file included from...
+./ra/fsp/inc/api/../../src/bsp/mcu/all/bsp_common.h(32): error: 'bsp_linker_info.h' file not found
+#include "bsp_linker_info.h"
+         ^~~~~~~~~~~~~~~~~~~
+2 warnings and 1 error generated.
+compiling system.c...
+warning: unknown warning option '-Wno-unused-but-set-variable'; did you mean '-Wno-unused-const-variable'? [-Wunknown-warning-option]
+warning: unknown warning option '-Wno-deprecated-non-prototype' [-Wunknown-warning-option]
+F:/MYWORK/program/RS/project/RS_TEST0/ra/fsp/src/bsp/mcu/all/bsp_ospi_b.c(18): warning: In file included from...
+./ra/fsp/inc/api\bsp_api.h(50): warning: In file included from...
+./ra/fsp/inc/api/../../src/bsp/mcu/all/bsp_common.h(32): error: 'bsp_linker_info.h' file not found
+#include "bsp_linker_info.h"
+         ^~~~~~~~~~~~~~~~~~~
+2 warnings and 1 error generated.
+compiling bsp_ospi_b.c...
+warning: unknown warning option '-Wno-unused-but-set-variable'; did you mean '-Wno-unused-const-variable'? [-Wunknown-warning-option]
+warning: unknown warning option '-Wno-deprecated-non-prototype' [-Wunknown-warning-option]
+F:/MYWORK/program/RS/project/RS_TEST0/ra/fsp/src/bsp/mcu/all/bsp_irq.c(10): warning: In file included from...
+./ra/fsp/inc/api\bsp_api.h(50): warning: In file included from...
+./ra/fsp/inc/api/../../src/bsp/mcu/all/bsp_common.h(32): error: 'bsp_linker_info.h' file not found
+#include "bsp_linker_info.h"
+         ^~~~~~~~~~~~~~~~~~~
+2 warnings and 1 error generated.
+compiling bsp_irq.c...
+warning: unknown warning option '-Wno-unused-but-set-variable'; did you mean '-Wno-unused-const-variable'? [-Wunknown-warning-option]
+warning: unknown warning option '-Wno-deprecated-non-prototype' [-Wunknown-warning-option]
+F:/MYWORK/program/RS/project/RS_TEST0/ra/fsp/src/bsp/mcu/all/bsp_io.c(10): warning: In file included from...
+./ra/fsp/inc/api\bsp_api.h(50): warning: In file included from...
+./ra/fsp/inc/api/../../src/bsp/mcu/all/bsp_common.h(32): error: 'bsp_linker_info.h' file not found
+#include "bsp_linker_info.h"
+         ^~~~~~~~~~~~~~~~~~~
+2 warnings and 1 error generated.
+compiling bsp_io.c...
+warning: unknown warning option '-Wno-unused-but-set-variable'; did you mean '-Wno-unused-const-variable'? [-Wunknown-warning-option]
+warning: unknown warning option '-Wno-deprecated-non-prototype' [-Wunknown-warning-option]
+F:/MYWORK/program/RS/project/RS_TEST0/ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/startup.c(15): warning: In file included from...
+./ra/fsp/inc/api\bsp_api.h(50): warning: In file included from...
+./ra/fsp/inc/api/../../src/bsp/mcu/all/bsp_common.h(32): error: 'bsp_linker_info.h' file not found
+#include "bsp_linker_info.h"
+         ^~~~~~~~~~~~~~~~~~~
+2 warnings and 1 error generated.
+compiling startup.c...
+warning: unknown warning option '-Wno-unused-but-set-variable'; did you mean '-Wno-unused-const-variable'? [-Wunknown-warning-option]
+warning: unknown warning option '-Wno-deprecated-non-prototype' [-Wunknown-warning-option]
+F:/MYWORK/program/RS/project/RS_TEST0/ra/fsp/src/bsp/mcu/all/bsp_delay.c(10): warning: In file included from...
+./ra/fsp/inc/api\bsp_api.h(50): warning: In file included from...
+./ra/fsp/inc/api/../../src/bsp/mcu/all/bsp_common.h(32): error: 'bsp_linker_info.h' file not found
+#include "bsp_linker_info.h"
+         ^~~~~~~~~~~~~~~~~~~
+2 warnings and 1 error generated.
+compiling bsp_delay.c...
+warning: unknown warning option '-Wno-unused-but-set-variable'; did you mean '-Wno-unused-const-variable'? [-Wunknown-warning-option]
+warning: unknown warning option '-Wno-deprecated-non-prototype' [-Wunknown-warning-option]
+F:/MYWORK/program/RS/project/RS_TEST0/ra/fsp/src/bsp/mcu/all/bsp_clocks.c(10): warning: In file included from...
+F:/MYWORK/program/RS/project/RS_TEST0/ra/fsp/src/bsp/mcu/all/bsp_clocks.h(14): warning: In file included from...
+./ra/fsp/inc/api\bsp_api.h(50): warning: In file included from...
+./ra/fsp/inc/api/../../src/bsp/mcu/all/bsp_common.h(32): error: 'bsp_linker_info.h' file not found
+#include "bsp_linker_info.h"
+         ^~~~~~~~~~~~~~~~~~~
+2 warnings and 1 error generated.
+compiling bsp_clocks.c...
+warning: unknown warning option '-Wno-unused-but-set-variable'; did you mean '-Wno-unused-const-variable'? [-Wunknown-warning-option]
+warning: unknown warning option '-Wno-deprecated-non-prototype' [-Wunknown-warning-option]
+src/hal_warmstart.c(7): warning: In file included from...
+./ra_gen\hal_data.h(5): warning: In file included from...
+./ra/fsp/inc/api\bsp_api.h(50): warning: In file included from...
+./ra/fsp/inc/api/../../src/bsp/mcu/all/bsp_common.h(32): error: 'bsp_linker_info.h' file not found
+#include "bsp_linker_info.h"
+         ^~~~~~~~~~~~~~~~~~~
+2 warnings and 1 error generated.
+compiling hal_warmstart.c...
+warning: unknown warning option '-Wno-unused-but-set-variable'; did you mean '-Wno-unused-const-variable'? [-Wunknown-warning-option]
+warning: unknown warning option '-Wno-deprecated-non-prototype' [-Wunknown-warning-option]
+F:/MYWORK/program/RS/project/RS_TEST0/ra/fsp/src/bsp/mcu/all/bsp_ipc.c(10): warning: In file included from...
+./ra/fsp/inc/api\bsp_api.h(50): warning: In file included from...
+./ra/fsp/inc/api/../../src/bsp/mcu/all/bsp_common.h(32): error: 'bsp_linker_info.h' file not found
+#include "bsp_linker_info.h"
+         ^~~~~~~~~~~~~~~~~~~
+2 warnings and 1 error generated.
+compiling bsp_ipc.c...
+warning: unknown warning option '-Wno-unused-but-set-variable'; did you mean '-Wno-unused-const-variable'? [-Wunknown-warning-option]
+warning: unknown warning option '-Wno-deprecated-non-prototype' [-Wunknown-warning-option]
+F:/MYWORK/program/RS/project/RS_TEST0/ra/fsp/src/bsp/mcu/all/bsp_common.c(11): warning: In file included from...
+./ra/fsp/inc/api\bsp_api.h(50): warning: In file included from...
+./ra/fsp/inc/api/../../src/bsp/mcu/all/bsp_common.h(32): error: 'bsp_linker_info.h' file not found
+#include "bsp_linker_info.h"
+         ^~~~~~~~~~~~~~~~~~~
+2 warnings and 1 error generated.
+compiling bsp_common.c...
+warning: unknown warning option '-Wno-unused-but-set-variable'; did you mean '-Wno-unused-const-variable'? [-Wunknown-warning-option]
+warning: unknown warning option '-Wno-deprecated-non-prototype' [-Wunknown-warning-option]
+F:/MYWORK/program/RS/project/RS_TEST0/ra/fsp/src/bsp/mcu/all/bsp_register_protection.c(10): warning: In file included from...
+./ra/fsp/inc/api\bsp_api.h(50): warning: In file included from...
+./ra/fsp/inc/api/../../src/bsp/mcu/all/bsp_common.h(32): error: 'bsp_linker_info.h' file not found
+#include "bsp_linker_info.h"
+         ^~~~~~~~~~~~~~~~~~~
+2 warnings and 1 error generated.
+compiling bsp_register_protection.c...
+warning: unknown warning option '-Wno-unused-but-set-variable'; did you mean '-Wno-unused-const-variable'? [-Wunknown-warning-option]
+warning: unknown warning option '-Wno-deprecated-non-prototype' [-Wunknown-warning-option]
+F:/MYWORK/program/RS/project/RS_TEST0/ra/fsp/src/bsp/mcu/all/bsp_sdram.c(18): warning: In file included from...
+./ra/fsp/inc/api\bsp_api.h(50): warning: In file included from...
+./ra/fsp/inc/api/../../src/bsp/mcu/all/bsp_common.h(32): error: 'bsp_linker_info.h' file not found
+#include "bsp_linker_info.h"
+         ^~~~~~~~~~~~~~~~~~~
+2 warnings and 1 error generated.
+compiling bsp_sdram.c...
+warning: unknown warning option '-Wno-unused-but-set-variable'; did you mean '-Wno-unused-const-variable'? [-Wunknown-warning-option]
+warning: unknown warning option '-Wno-deprecated-non-prototype' [-Wunknown-warning-option]
+F:/MYWORK/program/RS/project/RS_TEST0/ra/fsp/src/bsp/mcu/all/bsp_security.c(10): warning: In file included from...
+./ra/fsp/inc/api\bsp_api.h(50): warning: In file included from...
+./ra/fsp/inc/api/../../src/bsp/mcu/all/bsp_common.h(32): error: 'bsp_linker_info.h' file not found
+#include "bsp_linker_info.h"
+         ^~~~~~~~~~~~~~~~~~~
+2 warnings and 1 error generated.
+compiling bsp_security.c...
+warning: unknown warning option '-Wno-unused-but-set-variable'; did you mean '-Wno-unused-const-variable'? [-Wunknown-warning-option]
+warning: unknown warning option '-Wno-deprecated-non-prototype' [-Wunknown-warning-option]
+F:/MYWORK/program/RS/project/RS_TEST0/ra/fsp/src/bsp/mcu/ra6m5/bsp_linker.c(7): warning: In file included from...
+./ra/fsp/inc/api\bsp_api.h(50): warning: In file included from...
+./ra/fsp/inc/api/../../src/bsp/mcu/all/bsp_common.h(32): error: 'bsp_linker_info.h' file not found
+#include "bsp_linker_info.h"
+         ^~~~~~~~~~~~~~~~~~~
+2 warnings and 1 error generated.
+compiling bsp_linker.c...
+warning: unknown warning option '-Wno-unused-but-set-variable'; did you mean '-Wno-unused-const-variable'? [-Wunknown-warning-option]
+warning: unknown warning option '-Wno-deprecated-non-prototype' [-Wunknown-warning-option]
+F:/MYWORK/program/RS/project/RS_TEST0/ra_gen/common_data.c(2): warning: In file included from...
+./ra_gen/common_data.h(5): warning: In file included from...
+./ra/fsp/inc/api\bsp_api.h(50): warning: In file included from...
+./ra/fsp/inc/api/../../src/bsp/mcu/all/bsp_common.h(32): error: 'bsp_linker_info.h' file not found
+#include "bsp_linker_info.h"
+         ^~~~~~~~~~~~~~~~~~~
+2 warnings and 1 error generated.
+compiling common_data.c...
+warning: unknown warning option '-Wno-unused-but-set-variable'; did you mean '-Wno-unused-const-variable'? [-Wunknown-warning-option]
+warning: unknown warning option '-Wno-deprecated-non-prototype' [-Wunknown-warning-option]
+F:/MYWORK/program/RS/project/RS_TEST0/ra/fsp/src/r_ioport/r_ioport.c(11): warning: In file included from...
+./ra/fsp/inc/api\bsp_api.h(50): warning: In file included from...
+./ra/fsp/inc/api/../../src/bsp/mcu/all/bsp_common.h(32): error: 'bsp_linker_info.h' file not found
+#include "bsp_linker_info.h"
+         ^~~~~~~~~~~~~~~~~~~
+2 warnings and 1 error generated.
+compiling r_ioport.c...
+warning: unknown warning option '-Wno-unused-but-set-variable'; did you mean '-Wno-unused-const-variable'? [-Wunknown-warning-option]
+warning: unknown warning option '-Wno-deprecated-non-prototype' [-Wunknown-warning-option]
+F:/MYWORK/program/RS/project/RS_TEST0/ra_gen/hal_data.c(2): warning: In file included from...
+./ra_gen/hal_data.h(5): warning: In file included from...
+./ra/fsp/inc/api\bsp_api.h(50): warning: In file included from...
+./ra/fsp/inc/api/../../src/bsp/mcu/all/bsp_common.h(32): error: 'bsp_linker_info.h' file not found
+#include "bsp_linker_info.h"
+         ^~~~~~~~~~~~~~~~~~~
+2 warnings and 1 error generated.
+compiling hal_data.c...
+warning: unknown warning option '-Wno-unused-but-set-variable'; did you mean '-Wno-unused-const-variable'? [-Wunknown-warning-option]
+warning: unknown warning option '-Wno-deprecated-non-prototype' [-Wunknown-warning-option]
+F:/MYWORK/program/RS/project/RS_TEST0/ra_gen/main.c(2): warning: In file included from...
+./ra_gen/hal_data.h(5): warning: In file included from...
+./ra/fsp/inc/api\bsp_api.h(50): warning: In file included from...
+./ra/fsp/inc/api/../../src/bsp/mcu/all/bsp_common.h(32): error: 'bsp_linker_info.h' file not found
+#include "bsp_linker_info.h"
+         ^~~~~~~~~~~~~~~~~~~
+2 warnings and 1 error generated.
+compiling main.c...
+warning: unknown warning option '-Wno-unused-but-set-variable'; did you mean '-Wno-unused-const-variable'? [-Wunknown-warning-option]
+warning: unknown warning option '-Wno-deprecated-non-prototype' [-Wunknown-warning-option]
+F:/MYWORK/program/RS/project/RS_TEST0/ra_gen/pin_data.c(2): warning: In file included from...
+./ra/fsp/inc/api\bsp_api.h(50): warning: In file included from...
+./ra/fsp/inc/api/../../src/bsp/mcu/all/bsp_common.h(32): error: 'bsp_linker_info.h' file not found
+#include "bsp_linker_info.h"
+         ^~~~~~~~~~~~~~~~~~~
+2 warnings and 1 error generated.
+compiling pin_data.c...
+warning: unknown warning option '-Wno-unused-but-set-variable'; did you mean '-Wno-unused-const-variable'? [-Wunknown-warning-option]
+warning: unknown warning option '-Wno-deprecated-non-prototype' [-Wunknown-warning-option]
+F:/MYWORK/program/RS/project/RS_TEST0/ra_gen/vector_data.c(2): warning: In file included from...
+./ra/fsp/inc/api\bsp_api.h(50): warning: In file included from...
+./ra/fsp/inc/api/../../src/bsp/mcu/all/bsp_common.h(32): error: 'bsp_linker_info.h' file not found
+#include "bsp_linker_info.h"
+         ^~~~~~~~~~~~~~~~~~~
+2 warnings and 1 error generated.
+compiling vector_data.c...
+".\Objects\RS_TEST0.axf" - 24 Error(s), 48 Warning(s).
+
+<h2>Software Packages used:</h2>
+
+Package Vendor: Renesas
+                
+                Renesas.Project Content.1.0.0
+                Project content managed by the Renesas Smart Configurator
+   * Component: Build Configuration Version: 
+   * Component: ra Version: 
+   * Component: Generated Data Version: 
+   * Component: Linker Script Version: 
+
+Package Vendor: Renesas
+                https://www2.renesas.eu/Keil_MDK_Packs/Renesas.RA_DFP.6.3.0.pack
+                Renesas.RA_DFP.6.3.0
+                Renesas RA series device family pack
+   * Component: RA Configuration Version: 1.0.0
+
+<h2>Collection of Component include folders:</h2>
+  .\RTE\_Target_1
+  .\ra\arm\CMSIS_6\CMSIS\Core\Include
+  .\ra\fsp\inc
+  .\ra\fsp\inc\api
+  .\ra\fsp\inc\instances
+  .\ra_cfg\fsp_cfg
+  .\ra_cfg\fsp_cfg\bsp
+  .\ra_gen
+  .\src
+
+<h2>Collection of Component Files used:</h2>
+
+   * Component: Renesas::Flex Software:Build Configuration
+      Include file:  ra_cfg\fsp_cfg\bsp\bsp_mcu_device_cfg.h
+      Include file:  ra_cfg\fsp_cfg\bsp\board_cfg.h
+      Include file:  ra_cfg\fsp_cfg\r_ioport_cfg.h
+      Include file:  ra_cfg\fsp_cfg\bsp\bsp_mcu_ofs_cfg.h
+      Include file:  ra_cfg\fsp_cfg\bsp\bsp_cfg.h
+      Include file:  ra_cfg\fsp_cfg\bsp\bsp_pin_cfg.h
+      Include file:  ra_cfg\fsp_cfg\bsp\bsp_mcu_family_cfg.h
+      Include file:  ra_cfg\fsp_cfg\bsp\bsp_mcu_device_pn_cfg.h
+
+   * Component: Renesas::Flex Software:Components:ra
+      Include file:  ra\arm\CMSIS_6\CMSIS\Core\Include\core_cm0plus.h
+      Include file:  ra\arm\CMSIS_6\CMSIS\Core\Include\core_cm1.h
+      Include file:  ra\arm\CMSIS_6\CMSIS\Core\Include\a-profile\cmsis_gcc_a.h
+      Include file:  ra\arm\CMSIS_6\CMSIS\Core\Include\a-profile\cmsis_armclang_a.h
+      Include file:  ra\arm\CMSIS_6\CMSIS\Core\Include\a-profile\cmsis_iccarm_a.h
+      Include file:  ra\arm\CMSIS_6\CMSIS\Core\Include\core_cm0.h
+      Include file:  ra\arm\CMSIS_6\CMSIS\Core\Include\core_cm23.h
+      Include file:  ra\arm\CMSIS_6\CMSIS\Core\Include\a-profile\cmsis_cp15.h
+      Include file:  ra\arm\CMSIS_6\CMSIS\Core\Include\a-profile\irq_ctrl.h
+      Include file:  ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_clang.h
+      Include file:  ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_gcc.h
+      Include file:  ra\arm\CMSIS_6\CMSIS\Core\Include\core_cm3.h
+      Include file:  ra\arm\CMSIS_6\CMSIS\Core\Include\core_cm33.h
+      Include file:  ra\arm\CMSIS_6\CMSIS\Core\Include\core_ca.h
+      Include file:  ra\arm\CMSIS_6\CMSIS\Core\Include\core_cm35p.h
+      Include file:  ra\arm\CMSIS_6\CMSIS\Core\Include\a-profile\cmsis_clang_a.h
+      Include file:  ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_armclang.h
+      Include file:  ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_compiler.h
+      Include file:  ra\arm\CMSIS_6\CMSIS\Core\Include\cmsis_version.h
+      Include file:  ra\arm\CMSIS_6\CMSIS\Core\Include\r-profile\cmsis_armclang_r.h
+      Include file:  ra\arm\CMSIS_6\CMSIS\Core\Include\r-profile\cmsis_clang_r.h
+      Include file:  ra\arm\CMSIS_6\CMSIS\Core\Include\r-profile\cmsis_gcc_r.h
+      Include file:  ra\arm\CMSIS_6\CMSIS\Core\Include\m-profile\armv8m_pmu.h
+      Include file:  ra\arm\CMSIS_6\CMSIS\Core\Include\m-profile\cmsis_tiarmclang_m.h
+      Include file:  ra\fsp\inc\api\bsp_api.h
+      Include file:  ra\fsp\inc\api\r_ioport_api.h
+      Include file:  ra\arm\CMSIS_6\CMSIS\Core\Include\core_cm55.h
+      Include file:  ra\fsp\inc\api\fsp_common_api.h
+      Include file:  ra\fsp\inc\fsp_version.h
+      Include file:  ra\fsp\inc\instances\r_ioport.h
+      Include file:  ra\fsp\src\bsp\cmsis\Device\RENESAS\Include\R7FA6M5BH.h
+      Include file:  ra\fsp\src\bsp\cmsis\Device\RENESAS\Include\system.h
+      Include file:  ra\arm\CMSIS_6\CMSIS\Core\Include\core_cm7.h
+      Include file:  ra\arm\CMSIS_6\CMSIS\Core\Include\m-profile\armv7m_mpu.h
+      Include file:  ra\arm\CMSIS_6\CMSIS\Core\Include\core_cm85.h
+      Include file:  ra\arm\CMSIS_6\CMSIS\Core\Include\core_sc300.h
+      Include file:  ra\arm\CMSIS_6\CMSIS\Core\Include\core_sc000.h
+      Include file:  ra\fsp\src\bsp\cmsis\Device\RENESAS\Include\renesas.h
+      Include file:  ra\fsp\inc\fsp_features.h
+      Include file:  ra\arm\CMSIS_6\CMSIS\Core\Include\m-profile\cmsis_armclang_m.h
+      Include file:  ra\arm\CMSIS_6\CMSIS\Core\Include\tz_context.h
+      Include file:  ra\arm\CMSIS_6\CMSIS\Core\Include\core_cm4.h
+      Include file:  ra\arm\CMSIS_6\CMSIS\Core\Include\m-profile\armv81m_pac.h
+      Include file:  ra\arm\CMSIS_6\CMSIS\Core\Include\m-profile\cmsis_iccarm_m.h
+      Include file:  ra\arm\CMSIS_6\CMSIS\Core\Include\m-profile\armv8m_mpu.h
+      Include file:  ra\arm\CMSIS_6\CMSIS\Core\Include\core_starmc1.h
+      Include file:  ra\arm\CMSIS_6\CMSIS\Core\Include\m-profile\cmsis_clang_m.h
+      Include file:  ra\arm\CMSIS_6\CMSIS\Core\Include\m-profile\cmsis_gcc_m.h
+      Include file:  ra\arm\CMSIS_6\CMSIS\Core\Include\m-profile\armv7m_cachel1.h
+      Include file:  ra\arm\CMSIS_6\CMSIS\Core\Include\core_cm52.h
+      Source file:   ra\fsp\src\bsp\cmsis\Device\RENESAS\Source\system.c
+      Include file:  ra\fsp\src\bsp\mcu\all\bsp_delay.h
+      Source file:   ra\fsp\src\bsp\mcu\all\bsp_io.c
+      Include file:  ra\fsp\src\bsp\mcu\all\bsp_group_irq.h
+      Source file:   ra\fsp\src\bsp\mcu\all\bsp_ipc.c
+      Source file:   ra\fsp\src\bsp\mcu\all\bsp_clocks.c
+      Include file:  ra\fsp\src\bsp\mcu\all\bsp_macl.h
+      Source file:   ra\fsp\src\bsp\mcu\all\bsp_sbrk.c
+      Include file:  ra\fsp\src\bsp\mcu\all\bsp_mmf.h
+      Include file:  ra\fsp\src\bsp\mcu\all\bsp_sdram.h
+      Include file:  ra\fsp\src\bsp\mcu\all\bsp_common.h
+      Source file:   ra\fsp\src\bsp\mcu\all\bsp_ospi_b.c
+      Include file:  ra\fsp\src\bsp\mcu\all\bsp_ospi_b.h
+      Source file:   ra\fsp\src\bsp\mcu\all\bsp_common.c
+      Source file:   ra\fsp\src\bsp\mcu\all\bsp_delay.c
+      Source file:   ra\fsp\src\bsp\mcu\all\bsp_guard.c
+      Include file:  ra\fsp\src\bsp\mcu\all\bsp_module_stop.h
+      Source file:   ra\fsp\src\bsp\mcu\all\bsp_register_protection.c
+      Include file:  ra\fsp\src\bsp\mcu\all\bsp_io.h
+      Include file:  ra\fsp\src\bsp\mcu\all\bsp_register_protection.h
+      Source file:   ra\fsp\src\bsp\mcu\all\bsp_sdram.c
+      Include file:  ra\fsp\src\bsp\mcu\all\bsp_ipc.h
+      Include file:  ra\fsp\src\bsp\mcu\all\bsp_mcu_api.h
+      Include file:  ra\fsp\src\bsp\mcu\all\bsp_irq.h
+      Include file:  ra\fsp\src\bsp\mcu\all\bsp_clocks.h
+      Include file:  ra\fsp\src\bsp\mcu\all\bsp_guard.h
+      Source file:   ra\fsp\src\bsp\mcu\all\bsp_group_irq.c
+      Source file:   ra\fsp\src\bsp\cmsis\Device\RENESAS\Source\startup.c
+      Include file:  ra\fsp\src\bsp\mcu\all\bsp_compiler_support.h
+      Source file:   ra\fsp\src\bsp\mcu\all\bsp_irq.c
+      Source file:   ra\fsp\src\bsp\mcu\all\bsp_macl.c
+      Include file:  ra\fsp\src\bsp\mcu\all\bsp_exceptions.h
+      Include file:  ra\fsp\src\bsp\mcu\ra6m5\bsp_feature.h
+      Include file:  ra\fsp\src\bsp\mcu\all\bsp_security.h
+      Source file:   ra\fsp\src\bsp\mcu\ra6m5\bsp_linker.c
+      Include file:  ra\fsp\src\bsp\mcu\all\bsp_tfu.h
+      Include file:  ra\fsp\src\bsp\mcu\ra6m5\bsp_peripheral.h
+      Include file:  ra\fsp\src\bsp\mcu\ra6m5\bsp_mcu_info.h
+      Source file:   ra\fsp\src\r_ioport\r_ioport.c
+      Source file:   ra\fsp\src\bsp\mcu\all\bsp_security.c
+      Include file:  ra\fsp\src\bsp\mcu\ra6m5\bsp_elc.h
+
+   * Component: Renesas::Flex Software:Generated Data
+      Source file:   ra_gen\common_data.c
+      Source file:   ra_gen\hal_data.c
+      Include file:  ra_gen\hal_data.h
+      Source file:   ra_gen\main.c
+      Source file:   ra_gen\pin_data.c
+      Include file:  ra_gen\vector_data.h
+      Source file:   ra_gen\vector_data.c
+      Include file:  ra_gen\bsp_clock_cfg.h
+      Include file:  ra_gen\common_data.h
+
+   * Component: Renesas::Flex Software:Linker Script
+
+   * Component: Renesas::Flex Software:RA Configuration:1.0.0
+Target not created.
+Build Time Elapsed:  00:00:02
+</pre>
+</body>
+</html>
